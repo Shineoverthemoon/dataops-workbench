@@ -51,6 +51,8 @@ def _basis_frame(result: PipelineResult) -> pd.DataFrame:
 def render_overview(result: PipelineResult) -> None:
     st.subheader("Run summary")
     st.markdown(f"**{result.headline()}**")
+    if result.evaluation_note:
+        st.caption(result.evaluation_note)
 
     source = result.source
     st.caption(f"Source: `{source.source_name}` ({source.source_type}). {source.detail}")

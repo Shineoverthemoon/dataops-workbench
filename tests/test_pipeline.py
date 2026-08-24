@@ -8,6 +8,7 @@ particular number.
 from __future__ import annotations
 
 import dataclasses
+import re
 
 import pandas as pd
 import pytest
@@ -39,6 +40,50 @@ class TestRunPipeline:
         validation = messy_csv_result.validation
         assert validation.rows_passed + validation.rows_failed == validation.rows_evaluated
         assert f"{validation.rows_passed:,} passing" in messy_csv_result.headline()
+
+    def test_headline_states_every_stage_and_its_arithmetic_closes(
+        self, messy_csv_result: PipelineResult
+    ) -> None:
+        # The headline is the one number a client reads without opening a tab, so
+        # each figure in it must come from the pipeline result and the two
+        # subtractions between them must be accounted for on screen.
+        normalization = messy_csv_result.normalization
+        validation = messy_csv_result.validation
+        headline = messy_csv_result.headline()
+
+        figures = re.findall(r"([\d,]+) (?:source rows|evaluated|passing|rejected)", headline)
+        source_rows, evaluated, passing, rejected = (int(n.replace(",", "")) for n in figures)
+
+        assert source_rows == normalization.input_rows
+        assert evaluated == validation.rows_evaluated
+        assert passing == validation.rows_passed
+        assert rejected == validation.rows_failed
+
+        assert passing + rejected == evaluated
+        assert source_rows - evaluated == normalization.dropped_empty_rows
+        assert f"({validation.pass_rate:.1f}% pass rate)" in headline
+
+        # Any gap between the first two figures has to be explained, not implied.
+        note = messy_csv_result.evaluation_note
+        assert bool(note) is (source_rows != evaluated)
+        if note:
+            assert f"{source_rows - evaluated:,} row(s)" in note
+
+    def test_no_evaluation_note_when_nothing_was_dropped_before_validation(self) -> None:
+        frame = pd.DataFrame(
+            {
+                "order_id": ["ORD-1", "ORD-2"],
+                "order_date": ["2024-01-10", "2024-01-20"],
+                "customer_id": ["CUST-1", "CUST-2"],
+                "quantity": ["1", "2"],
+                "unit_price": ["10.00", "20.00"],
+            }
+        )
+        result = run_pipeline(
+            LoadResult(frame=frame, source_name="orders.csv", source_type="csv")
+        )
+        assert result.evaluation_note == ""
+        assert "2 source rows → 2 evaluated → 2 passing / 0 rejected" in result.headline()
 
     def test_no_row_is_lost_or_invented(self, messy_csv_result: PipelineResult) -> None:
         normalization = messy_csv_result.normalization

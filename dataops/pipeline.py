@@ -47,11 +47,36 @@ class PipelineResult:
         return self.validation.failing
 
     def headline(self) -> str:
+        """One line covering every stage, so the arithmetic is checkable.
+
+        The evaluated count is stated explicitly because it is not always the
+        number of rows read: :func:`dataops.normalization.normalize` removes rows
+        that hold no value in any column before the validator sees them, so
+        ``passing + rejected`` totals the evaluated rows, not the source rows.
+        :meth:`evaluation_note` explains the difference whenever there is one.
+        """
         return (
-            f"{self.normalization.input_rows:,} rows read → "
+            f"{self.normalization.input_rows:,} source rows → "
+            f"{self.validation.rows_evaluated:,} evaluated → "
             f"{self.validation.rows_passed:,} passing / "
             f"{self.validation.rows_failed:,} rejected "
             f"({self.validation.pass_rate:.1f}% pass rate)"
+        )
+
+    @property
+    def evaluation_note(self) -> str:
+        """Why fewer rows were evaluated than read, or "" when none were removed.
+
+        Derived from the same two numbers the headline prints, so the note can
+        never disagree with it.
+        """
+        removed = self.normalization.input_rows - self.validation.rows_evaluated
+        if removed <= 0:
+            return ""
+        return (
+            f"{removed:,} row(s) held no value in any column and were removed as blank "
+            "before validation, so they are counted as neither passing nor rejected. "
+            "Every other row read from the source is evaluated exactly once."
         )
 
 

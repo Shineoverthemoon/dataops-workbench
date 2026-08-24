@@ -1,0 +1,59 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dataops-workbench"
+version = "1.0.0"
+description = "Streamlit workbench that profiles, cleans, validates, analyses and reconciles messy business datasets."
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+authors = [{ name = "Joe Quinn" }]
+keywords = ["streamlit", "pandas", "data-quality", "validation", "reconciliation", "etl"]
+
+dependencies = [
+    "streamlit>=1.62",
+    "pandas>=2.2",
+    "numpy>=2.0",
+    "plotly>=5.24",
+    "openpyxl>=3.1",
+    "requests>=2.32",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-cov>=5.0",
+    "ruff>=0.6",
+]
+
+[tool.setuptools]
+packages = ["dataops", "dataops.ui"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q --strict-markers"
+markers = [
+    "integration: hits the live public API; deselected by default with -m 'not integration'",
+]
+filterwarnings = ["error::FutureWarning"]
+
+[tool.coverage.run]
+source = ["dataops"]
+omit = ["dataops/ui/*", "dataops/charts.py"]
+
+[tool.coverage.report]
+show_missing = true
+skip_covered = false
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "C4", "RUF"]
+ignore = ["E501"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["dataops"]

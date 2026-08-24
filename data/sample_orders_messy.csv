@@ -1,0 +1,318 @@
+Order ID, Order Date,Cust ID,Customer Name ,Region,Sales Channel,Product Name,Category,QTY,Unit Price,Discount %,Order Status,internal notes
+ ORD-10001 ,2024-03-25,CUST-0052,   Mira Moreau ,NORTH,in-store, Branded Polo Shirt ,apparel,8,27.50,5%,Completed,
+ORD-10002,05/28/2024,CUST-0021,Greta Cortez,West,partner,Branded Polo Shirt,Apparel,4,$27.50,15,refunded,
+ORD-10003,06-Mar-2024,CUST-0034,Petra Bell,West,retail,Softshell Fleece Jacket,Apparel,2,  64.00 ,5,completed,priority
+ORD-10004,"April 05, 2024",CUST-0045,Mira Iversen,South,partner,Mechanical Keyboard,electronics,8,USD 119.95,0,cancelled,resend invoice
+ORD-10005,2024/04/22,CUST-0011,,EAST,partner,LED Desk Lamp,Home & Kitchen,7,42.30,5,completed,
+ORD-10006,2024-04-02,CUST-0047,Ivo Iversen,South,Partner,Desk Organiser Tray,Office Supplies,7,$22.00,0%,pending,check PO
+ORD-10007,03/19/2024,CUST-0060,Sami Moreau,North,partner,Softshell Fleece Jacket,apparel,1,  64.00 ,0,Completed,
+ORD-10008,14-May-2024,CUST-0010,Ivo Alvarez,east,partner,Two-Drawer Filing Cabinet,Furniture,4,USD 165.00,20,completed,
+ORD-10009,"April 24, 2024",CUST-0011,   Caleb Pereira  ,NORTH,retail,Whiteboard Marker Pack,Office Supplies,5,11.40,10,completed,check PO
+ORD-10010,2024/03/16,CUST-0038,Farid Alvarez,South,partner,  Noise Cancelling Headset,electronics,6,$199.00,20,completed,call back
+   ORD-10011  ,2024-03-21,CUST-0035,Hana Hollis,North,Online,Ergonomic Task Chair,Furniture,1,  289.00 ,0%,completed,
+ORD-10012,03/24/2024,CUST-0056,Kiara Alvarez,West,partner,LED Desk Lamp,Home-&-Kitchen,2,USD 42.30,10,refunded,
+ORD-10013,10-May-2024,,Greta Cortez,EAST,partner,LED Desk Lamp,home & kitchen,8,42.30,0,Pending,call back
+ORD-10014,"April 03, 2024",CUST-0036,Dilan Hollis,South,partner,Filter Coffee Machine,Home & Kitchen,4,$74.99,10,COMPLETED,
+ORD-10015,2024/05/05,CUST-0060,Sami Moreau,north,retail,Whiteboard Marker Pack,Office Supplies,2,  11.40 ,0,completed,
+ORD-10016,2024-05-21,CUST-0006,Greta Takeda,East,in-store,Heavy Duty Stapler,office supplies,2,USD 18.20,0%,completed,check PO
+ORD-10017,02/01/2024,CUST-0019, Hana Farrow  ,NORTH,retail,Whiteboard Marker Pack,Office Supplies,5,11.40,0,completed,resend invoice
+ORD-10018,12-Feb-2024,CUST-0059,Kiara Iversen,  ,partner,Wireless Mouse,Electronics,2,$24.99,5,completed,
+ORD-10019,"February 17, 2024",CUST-0022,Rosa Rossi,East,partner, Whiteboard Marker Pack ,office supplies,3,  11.40 ,15,Completed,
+ORD-10020,2024/05/12,CUST-0051,Farid Bell,North,partner,Insulated Water Bottle,Home & Kitchen,7,USD 19.95,20,completed,call back
+ ORD-10021  ,2024-06-09,CUST-0005,Sami Rossi,NORTH,in-store,Insulated Water Bottle,Home & Kitchen,5,19.95,0%,completed,
+ORD-10022,2024-13-45,CUST-0023,Sami Cortez,west,partner,USB-C Docking Hub,electronics,6,$89.50,5,completed,
+ORD-10023,15-Mar-2024,CUST-0047,Ivo Iversen,West,partner,Insulated Water Bottle,Home-&-Kitchen,6,  19.95 ,0,cancelled,call back
+ORD-10024,"February 15, 2024",CUST-0050,Quinn Jansen,West,N/A,Branded Polo Shirt,Apparel,4,USD 27.50,0,completed,resend invoice
+ORD-10025,2024/02/22,CUST-0016,   Bea Gupta,WEST,online,Softshell Fleece Jacket,apparel,4,64.00,20,Cancelled,
+ORD-10026,2024-04-08,CUST-0032,Rosa Cortez,East,Partner,Branded Polo Shirt,Apparel,5,$27.50,5%,cancelled,priority
+ORD-10027,03/11/2024,CUST-0003,Quinn Duarte,North,retail,Branded Polo Shirt,Apparel,8,  27.50 ,5,COMPLETED,resend invoice
+ORD-10028,25-Mar-2024,CUST-0053,Jonas Gupta,Nrth,retail, Wireless Mouse ,electronics,5,USD 24.99,0,completed,
+ORD-10029,"March 25, 2024",CUST-0040,Hana Lindqvist,SOUTH,partner,Sit-Stand Desk 140cm,Furniture,2,549.00,0,completed,check PO
+ORD-10030,2024/02/29,CUST-0016,Bea Gupta,East,online,Mechanical Keyboard,Electronics,7,$119.95,0,completed,
+   ORD-10031,2024-04-07,CUST-0045,Mira Iversen,East,Online,Ergonomic Task Chair,furniture,5,  289.00 ,5%,Completed,
+ORD-10032,02/27/2024,CUST-0018,Bea Duarte,East,online,Branded Polo Shirt,Apparel,4,USD 27.50,0,null,
+ORD-10033,07-May-2024,CUST-0045,   Mira Iversen,WEST,retail,Insulated Water Bottle,Home & Kitchen,6,19.95,20,cancelled,call back
+ORD-10034,"January 18, 2024",CUST-0016,Bea Gupta,North,retail,Insulated Water Bottle,home & kitchen,twelve,$19.95,20,pending,
+ORD-10035,2024/04/09,CUST-0050,Quinn Jansen,North,online,LED Desk Lamp,Home & Kitchen,4,  42.30 ,5,completed,
+ORD-10036,2024-05-15,CUST-0047,Ivo Iversen,south,in-store,USB-C Docking Hub,Electronics,6,USD 89.50,15%,completed,check PO
+ORD-10037,05/12/2024,CUST-0032,Rosa Cortez,SOUTH,partner,   Noise Cancelling Headset,electronics,4,199.00,0,Completed,
+ORD-10038,17-Feb-2024,CUST-0040,Hana Lindqvist,North,retail,A4 Paper Ream,Office Supplies,1,$6.75,5,completed,
+ORD-10039,"March 14, 2024",CUST-0025,Petra Hollis,South,partner,27in 4K Monitor,Electronics,3,  379.00 ,5,pending,
+ORD-10040,2024/03/05,CUST-0007,Kiara Sandoval,South,online,Whiteboard Marker Pack,office supplies,-2,USD 11.40,20,COMPLETED,
+  ORD-10041,2024-04-17,CUST-0020, Omar Vance  ,WEST,in-store,Branded Polo Shirt,Apparel,6,27.50,20%,completed,
+ORD-10042,03/03/2024,CUST-0007,Kiara Sandoval,North,partner,Branded Polo Shirt,Apparel,4,$27.50,0,completed,
+ORD-10043,14-Mar-2024,CUST-0057,Amara Bell,north,online,Softshell Fleece Jacket,apparel,8,  64.00 ,0,Completed,priority
+ORD-10044,"May 22, 2024",CUST-0016,Bea Gupta,West,partner,Softshell Fleece Jacket,Apparel,5,USD 64.00,5,cancelled,
+ORD-10045,2024/03/16,CUST-0016,Bea Gupta,NORTH,online,LED Desk Lamp,Home-&-Kitchen,4,42.30,20,cancelled,
+ORD-10046,2024-05-17,CUST-0022,Rosa Rossi,North,Online,  Noise Cancelling Headset  ,electronics,2,$199.00,0%,completed,check PO
+ORD-10047,05/26/2024,CUST-0040,Hana Lindqvist,North,online,Softshell Fleece Jacket,Apparel,8,  64.00 ,-,pending,
+ORD-10048,28-Feb-2024,CUST-0008,Hana Pereira,East,online,Mechanical Keyboard,Electronics,3,USD 119.95,0,pending,
+ORD-10049,"May 05, 2024",CUST-0008, Hana Pereira,EAST,retail,27in 4K Monitor,electronics,4,379.00,10,Pending,
+ORD-10050,2024/05/18,CUST-0059,Kiara Iversen,north,online,Mechanical Keyboard,Electronics,7,$119.95,0,completed,call back
+   ORD-10051  ,2024-05-12,CUST-0018,Bea Duarte,North,Partner,Softshell Fleece Jacket,Apparel,2,  64.00 ,0%,cancelled,
+ORD-10052,04/15/2024,CUST-0025,Petra Hollis,East,partner,Heavy Duty Stapler,office supplies,7,USD 18.20,5,completed,
+ORD-10053,26-Mar-2024,CUST-0036,Dilan Hollis,EAST,online,USB-C Docking Hub,Electronics,4,89.50,150,COMPLETED,priority
+ORD-10054,"February 20, 2024",CUST-0029,Liam Gupta,North,online,Mechanical Keyboard,Electronics,6,$119.95,5,completed,resend invoice
+ORD-10055,2024/04/01,CUST-0046,Farid Takeda,West,retail, Open Bookshelf,furniture,6,  132.50 ,0,Completed,
+ORD-10056,  ,CUST-0001,Mira Jansen,South,Partner,Ergonomic Task Chair,Furniture,5,USD 289.00,10%,pending,check PO
+ORD-10057,05/04/2024,CUST-0052, Mira Moreau,SOUTH,partner,Heavy Duty Stapler,Office Supplies,4,18.20,5,pending,
+ORD-10058,18-Apr-2024,CUST-0009,Hana Lindqvist,East,partner,Insulated Water Bottle,home & kitchen,5,$19.95,0,completed,
+ORD-10059,"March 15, 2024",CUST-0001,Mira Jansen,NULL,partner,USB-C Docking Hub,Electronics,6,  89.50 ,10,completed,
+ORD-10060,2024/05/08,CUST-0026,Elena Gupta,East,online,USB-C Docking Hub,Electronics,7,USD 89.50,20,completed,
+ ORD-10061,2024-04-10,CUST-0005,Sami Rossi,EAST,Online,Filter Coffee Machine,home & kitchen,7,74.99,5%,Completed,
+ORD-10062,03/28/2024,CUST-0055,Farid Lindqvist,North,partner,Two-Drawer Filing Cabinet,Furniture,6,$165.00,5,completed,
+ORD-10063,28-Mar-2024,CUST-0050,Quinn Jansen,South,online,Mechanical Keyboard,Electronics,5,  119.95 ,20,completed,call back
+ORD-10064,"March 09, 2024",CUST-0012,Rosa Bell,east,partner,  Softshell Fleece Jacket  ,apparel,8,USD 64.00,20,completed,
+ORD-10065,2024/06/15,CUST-0050,  Quinn Jansen,SOUTH,partner,Filter Coffee Machine,Home & Kitchen,0,74.99,20,completed,
+ORD-10066,2024-04-21,CUST-0039,Petra Pereira,North,Partner,27in 4K Monitor,Electronics,3,$379.00,5%,canceled,check PO
+ORD-10067,03/16/2024,CUST-0053,Jonas Gupta,West,partner,Mechanical Keyboard,electronics,8,  119.95 ,5,Pending,resend invoice
+ORD-10068,29-Feb-2024,CUST-0047,,East,online,Softshell Fleece Jacket,Apparel,3,USD 64.00,20,pending,
+ORD-10069,"March 07, 2024",CUST-0024,Bea Hollis,EAST,retail,Mechanical Keyboard,Electronics,4,119.95,5,completed,check PO
+ORD-10070,2024/06/08,CUST-0004,Nadia Vance,West,partner,Sit-Stand Desk 140cm,furniture,1,$549.00,5,completed,
+ ORD-10071 ,2024-06-24,CUST-0015,Ivo Kowal,south,Partner,Heavy Duty Stapler,Gadgets,5,  18.20 ,0%,completed,
+ORD-10072,05/29/2024,CUST-0019,Hana Farrow,East,online,Branded Polo Shirt,Apparel,3,USD 27.50,20,pending,
+ORD-10073,05-May-2024,CUST-0001,   Mira Jansen ,SOUTH,online, Open Bookshelf ,furniture,1,132.50,5,Completed,call back
+ORD-10074,"March 31, 2024",CUST-0007,Kiara Sandoval,East,retail,Mechanical Keyboard,Electronics,8,$119.95,15,completed,
+ORD-10075,2024/04/26,CUST-0017,Greta Moreau,East,online,Sit-Stand Desk 140cm,Furniture,3.5,  549.00 ,20,completed,
+ORD-10076,2024-01-20,CUST-0031,Liam Kowal,East,Partner,Open Bookshelf,furniture,6,USD 132.50,10%,completed,check PO
+ORD-10077,03/22/2024,CUST-0055,Farid Lindqvist,NORTH,retail,Mechanical Keyboard,Electronics,7,119.95,5,completed,resend invoice
+ORD-10078,14-May-2024,CUST-0046,Farid Takeda,east,partner,Branded Polo Shirt,Apparel,6,$27.50,5,completed,
+ORD-10079,"April 24, 2024",CUST-0022,Rosa Rossi,East,retail,USB-C Docking Hub,electronics,8,  89.50 ,0,Cancelled,
+ORD-10080,2024/03/11,CUST-0026,Elena Gupta,North,  ,27in 4K Monitor,Electronics,1,USD 379.00,5,completed,
+  ORD-10081,2024-02-04,CUST-0049,   Rosa Takeda,WEST,Online,Open Bookshelf,Furniture,3,132.50,5%,completed,
+ORD-10082,05/11/2024,CUST-0006,Greta Takeda,South,retail,  Noise Cancelling Headset,electronics,2,$199.00,10,completed,
+ORD-10083,23-Mar-2024,CUST-0048,Quinn Hollis,South,partner,Branded Polo Shirt,Apparel,8,  27.50 ,5,completed,call back
+ORD-10084,"February 16, 2024",CUST-0043,Quinn Okafor,East,retail,A4 Paper Ream,Office Supplies,8,USD 6.75,15,completed,resend invoice
+ORD-10085,2024/04/25,CUST-0045,Mira Iversen,WEST,retail,Softshell Fleece Jacket,apparel,4,64.00,10,Completed,
+ORD-10086,2024-05-27,CUST-0023,Sami Cortez,East,Partner,Noise Cancelling Headset,Electronics,1,-49.99,0%,completed,priority
+ORD-10087,04/22/2024,CUST-0049,Rosa Takeda,South,retail,Softshell Fleece Jacket,Apparel,4,  64.00 ,0,completed,
+ORD-10088,02-Jun-2024,CUST-0026,Elena Gupta,West,partner,LED Desk Lamp,home & kitchen,8,USD 42.30,5,completed,
+ORD-10089,"February 25, 2024",CUST-0001,   Mira Jansen  ,EAST,retail,USB-C Docking Hub,Electronics,5,89.50,5,N/A,check PO
+ORD-10090,2024/02/21,CUST-0050,Quinn Jansen,West,partner,27in 4K Monitor,Electronics,7,$379.00,15,completed,call back
+   ORD-10091,2024-03-03,CUST-0044,Farid Okafor,East,in-store, LED Desk Lamp  ,home & kitchen,7,  42.30 ,20%,Completed,
+ORD-10092,05/12/2024,CUST-0027,Mira Okafor,north,retail,Noise Cancelling Headset,Electronics,3,USD 199.00,15,COMPLETED,
+ORD-10093,15-Mar-2024,CUST-0057,Amara Bell,NORTH,retail,Sit-Stand Desk 140cm,Furniture,5,549.00,5,completed,call back
+ORD-10094,"April 24, 2024",CUST-0041,Petra Farrow,North,online,Branded Polo Shirt,apparel,8,$27.50,20,completed,resend invoice
+ORD-10095,2024/04/15,CUST-0029,Liam Gupta,West,retail,LED Desk Lamp,Home & Kitchen,4,  42.30 ,null,refunded,
+ORD-10096,2024-04-20,CUST-0003,Quinn Duarte,West,Online,Noise Cancelling Headset,Electronics,8,USD 199.00,0%,completed,check PO
+ORD-10097,not a date,CUST-0032, Rosa Cortez  ,SOUTH,partner,Sit-Stand Desk 140cm,furniture,5,549.00,20,Refunded,resend invoice
+ORD-10098,03-Mar-2024,CUST-0007,Kiara Sandoval,North,partner,Softshell Fleece Jacket,Apparel,3,$64.00,5,pending,
+ORD-10099,"April 01, 2024",CUST-0034,Petra Bell,east,partner,Branded Polo Shirt,Apparel,7,  27.50 ,5,pending,check PO
+ORD-10100,2024/03/12,CUST-0054,Elena Okafor,West,retail, Filter Coffee Machine ,home & kitchen,4,USD 74.99,10,completed,
+  ORD-10101 ,2024-02-13,CUST-0007,Kiara Sandoval,EAST,in-store,Mechanical Keyboard,Electronics,6,119.95,0%,completed,
+ORD-10102,05/02/2024,CUST-0002,Mira Lindqvist,West,online,Heavy Duty Stapler,Office Supplies,N/A,$18.20,0,completed,
+ORD-10103,07-Jun-2024,CUST-0013,Hana Alvarez,East,retail,Filter Coffee Machine,home & kitchen,7,  74.99 ,0,Completed,call back
+ORD-10104,"June 01, 2024",CUST-0024,Bea Hollis,West,partner,Open Bookshelf,Furniture,1,USD 132.50,0,completed,
+ORD-10105,2024/02/28,CUST-0026, Elena Gupta ,EAST,online,Insulated Water Bottle,Home & Kitchen,1,19.95,10,COMPLETED,
+ORD-10106,2024-03-17,CUST-0015,Ivo Kowal,south,Online,Insulated Water Bottle,home & kitchen,5,$19.95,0%,completed,check PO
+ORD-10107,04/07/2024,CUST-0012,Rosa Bell,South,retail,Wireless Mouse,Electronics,1,  24.99 ,0,completed,resend invoice
+ORD-10108,25-Apr-2024,CUST-0007,Kiara Sandoval,South,retail,Filter Coffee Machine,Home & Kitchen,2,USD 74.99,0,completed,
+ORD-10109,"June 27, 2024",CUST-0016,Bea Gupta,WEST,online,   Branded Polo Shirt  ,apparel,4000,27.50,0,Pending,
+ORD-10110,2024/03/11,CUST-0003,Quinn Duarte,South,retail,USB-C Docking Hub,Electronics,7,$89.50,0,completed,
+  ORD-10111 ,2024-02-11,CUST-0032,Rosa Cortez,East,in-store,Ergonomic Task Chair,Furniture,7,  289.00 ,10%,completed,
+ORD-10112,04/24/2024,CUST-0013,Hana Alvarez,East,retail,Softshell Fleece Jacket,apparel,2,USD 64.00,10,completed,
+ORD-10113,10-Apr-2024,CUST-0031,   Liam Kowal  ,EAST,partner,Ergonomic Task Chair,-,3,289.00,15,completed,priority
+ORD-10114,"April 20, 2024",CUST-0018,Bea Duarte,North,retail,Wireless Mouse,Electronics,2,$24.99,0,completed,resend invoice
+ORD-10115,2024/02/18,CUST-0055,Farid Lindqvist,South,retail,Desk Organiser Tray,office supplies,6,  22.00 ,0,Completed,
+ORD-10116,2024-03-25,CUST-0045,Mira Iversen,East,Partner,Softshell Fleece Jacket,Apparel,7,USD 64.00,0%,pending,check PO
+ORD-10117,03/23/2024,CUST-0031,Liam Kowal,NORTH,partner,Filter Coffee Machine,Home & Kitchen,2,74.99,10,completed,resend invoice
+ORD-10118,04-Apr-2024,CUST-0001,Mira Jansen,East,retail,  Ergonomic Task Chair  ,furniture,3,$289.00,0,COMPLETED,
+ORD-10119,"February 20, 2024",CUST-0054,Elena Okafor,South,partner,Sit-Stand Desk 140cm,Furniture,-2,  549.00 ,15,completed,
+ORD-10120,2024/01/28,CUST-0030,Sami Farrow,north,retail,27in 4K Monitor,Electronics,4,USD 379.00,0,completed,call back
+   ORD-10121,2024-03-27,CUST-0021, Greta Cortez ,SOUTH,Online,Sit-Stand Desk 140cm,furniture,3,549.00,10%,Completed,
+ORD-10122,03/03/2024,CUST-0010,Ivo Alvarez,South,retail,Insulated Water Bottle,Home-&-Kitchen,5,$19.95,5,completed,
+ORD-10123,26-Apr-2024,CUST-0056,Kiara Alvarez,East,online,Mechanical Keyboard,Electronics,4,  119.95 ,10,completed,call back
+ORD-10124,"March 03, 2024",CUST-0025,Petra Hollis,North,partner,Branded Polo Shirt,apparel,7,USD 27.50,5,completed,
+ORD-10125,2024/02/17,CUST-0018,Bea Duarte,WEST,partner,Sit-Stand Desk 140cm,Furniture,4,549.00,15,cancelled,
+ORD-10126,2024-04-15,CUST-0053,Jonas Gupta,West,in-store,A4 Paper Ream,Office Supplies,3,$6.75,0%,cancelled,check PO
+ORD-10127,05/25/2024,CUST-0053,Jonas Gupta,east,partner, Wireless Mouse,electronics,6,  24.99 ,15,Completed,
+ORD-10128,21-Feb-2024,CUST-0014,Mira Kowal,North,online,NULL,Office Supplies,2,USD 6.75,20,completed,
+ORD-10129,"February 25, 2024",CUST-0037,  Bea Okafor,SOUTH,retail,Filter Coffee Machine,Home & Kitchen,3,74.99,0,pending,check PO
+ORD-10130,2024/02/05,CUST-0047,Ivo Iversen,West,retail,Two-Drawer Filing Cabinet,furniture,3,$165.00,0,pending,call back
+   ORD-10131  ,2024-06-10,CUST-0047,Ivo Iversen,East,Partner,Open Bookshelf,Furniture,1,  132.50 ,5%,COMPLETED,
+ORD-10132,04/04/2024,CUST-0043,Quinn Okafor,West,online,Whiteboard Marker Pack,Office Supplies,1,USD 11.40,10,completed,
+ORD-10133,29-Feb-2024,CUST-0041,Petra Farrow,SOUTH,retail,Wireless Mouse,electronics,4,24.99,15,Completed,priority
+ORD-10134,"February 04, 2024",CUST-0047,Ivo Iversen,south,online,Desk Organiser Tray,Office Supplies,4,$22.00,0,backordered,
+ORD-10135,2024/05/29,CUST-0053,Jonas Gupta,East,online,Two-Drawer Filing Cabinet,Furniture,1,  165.00 ,0,cancelled,
+ORD-10136,2024-01-24,CUST-0056,Kiara Alvarez,North,Partner, Sit-Stand Desk 140cm ,furniture,6,USD 549.00,5%,completed,check PO
+ORD-10137,05/15/2024,CUST-0034,  Petra Bell ,EAST,online,Insulated Water Bottle,Home & Kitchen,7,19.95,20,completed,
+ORD-10138,02-Feb-2024,CUST-0046,Farid Takeda,West,online,Ergonomic Task Chair,Furniture,5,$289.00,0,completed,
+ORD-10139,"March 09, 2024",CUST-0013,Hana Alvarez,South,retail,Filter Coffee Machine,home & kitchen,6,  74.99 ,0,Completed,
+ORD-10140,2024/04/11,CUST-0042,Kiara Farrow,East,partner,Branded Polo Shirt,Apparel,7,USD 27.50,5,completed,call back
+ ORD-10141 ,2024-02-01,CUST-0046,Farid Takeda,,Partner,Branded Polo Shirt,Apparel,2,27.50,5%,completed,
+ORD-10142,03/07/2024,CUST-0020,Omar Vance,West,retail,Insulated Water Bottle,home & kitchen,4,$19.95,0,completed,
+ORD-10143,03-Apr-2024,CUST-0060,Sami Moreau,Central,retail,Open Bookshelf,Furniture,3,  132.50 ,20,completed,call back
+ORD-10144,"April 24, 2024",CUST-0011,Caleb Pereira,South,retail,LED Desk Lamp,Home-&-Kitchen,8,USD 42.30,15,COMPLETED,
+ORD-10145,2024/05/30,CUST-0056, Kiara Alvarez ,EAST,online,   Softshell Fleece Jacket,apparel,7,64.00,0,Cancelled,
+ORD-10146,2024-03-31,CUST-0046,Farid Takeda,East,in-store,Branded Polo Shirt,Apparel,3,$27.50,0%,completed,check PO
+ORD-10147,04/26/2024,CUST-0047,Ivo Iversen,North,online,27in 4K Monitor,Electronics,5,  379.00 ,0,pending,
+ORD-10148,30-Mar-2024,CUST-0007,Kiara Sandoval,east,online,Desk Organiser Tray,office supplies,1,USD 22.00,5,pending,
+ORD-10149,"April 02, 2024",CUST-0014,Mira Kowal,WEST,online,Noise Cancelling Headset,Electronics,4,199.00,15,completed,check PO
+ORD-10150,2024/04/27,CUST-0055,Farid Lindqvist,South,retail,Mechanical Keyboard,Electronics,2,null,5,completed,
+   ORD-10151  ,2024-04-19,CUST-0056,Kiara Alvarez,North,Online,Open Bookshelf,furniture,4,  132.50 ,5%,Cancelled,
+ORD-10152,03/04/2024,CUST-0053,Jonas Gupta,South,online,Heavy Duty Stapler,Office Supplies,6,USD 18.20,20,cancelled,
+ORD-10153,16-Jan-2024,CUST-0027,  Mira Okafor  ,NORTH,retail,27in 4K Monitor,Electronics,7,379.00,0,completed,priority
+ORD-10154,"March 22, 2024",CUST-0044,Farid Okafor,East,online,  Softshell Fleece Jacket,apparel,6,$64.00,5,completed,
+ORD-10155,2024/04/01,CUST-0036,Dilan Hollis,west,online,Branded Polo Shirt,Apparel,3,  27.50 ,5,cancelled,
+ORD-10156,2024-04-23,CUST-0006,Greta Takeda,North,Online,Softshell Fleece Jacket,Apparel,5,USD 64.00,15%,completed,priority
+ORD-10157,04/20/2024,CUST-0060,Sami Moreau,WEST,  ,LED Desk Lamp,home & kitchen,8,42.30,10,Completed,
+ORD-10158,15-Apr-2024,CUST-0001,Mira Jansen,West,retail,Desk Organiser Tray,Office Supplies,1,$22.00,0,completed,
+ORD-10159,"February 10, 2024",CUST-0002,Mira Lindqvist,East,partner,A4 Paper Ream,Office Supplies,3,  6.75 ,0,completed,
+ORD-10160,2024/03/21,CUST-0009,Hana Lindqvist,West,partner,USB-C Docking Hub,electronics,6,USD 89.50,20,pending,call back
+  ORD-10161,2024-06-08,CUST-0048,  Quinn Hollis  ,SOUTH,in-store,Ergonomic Task Chair,Furniture,2,289.00,15%,completed,
+ORD-10162,05/11/2024,CUST-0032,Rosa Cortez,north,partner,Filter Coffee Machine,Home & Kitchen,7,1.2.3,0,completed,
+ORD-10163,22-Mar-2024,CUST-0008,Hana Pereira,East,retail,  27in 4K Monitor  ,electronics,8,  379.00 ,0,Completed,priority
+ORD-10164,"March 04, 2024",CUST-0046,Farid Takeda,North,online,Desk Organiser Tray,Office Supplies,1,USD 22.00,5,completed,resend invoice
+ORD-10165,2024/03/02,CUST-0049,Rosa Takeda,NORTH,online,Whiteboard Marker Pack,Office Supplies,2,11.40,0,pending,
+ORD-10166,2024-02-26,CUST-0054,Elena Okafor,North,Partner,Desk Organiser Tray,office supplies,1,$22.00,0%,completed,check PO
+ORD-10167,01/21/2024,CUST-0037,Bea Okafor,East,online,Ergonomic Task Chair,Furniture,5,  289.00 ,10,completed,
+ORD-10168,09-Mar-2024,CUST-0040,Hana Lindqvist,South,partner,Insulated Water Bottle,Home & Kitchen,2,USD 19.95,10,completed,
+ORD-10169,"February 24, 2024",CUST-0011, Caleb Pereira ,SOUTH,online,Branded Polo Shirt,apparel,1,27.50,5,Refunded,
+ORD-10170,2024/04/01,CUST-0015,Ivo Kowal,West,partner,LED Desk Lamp,Home & Kitchen,5,$42.30,15,COMPLETED,call back
+   ORD-10171 ,2024-04-13,CUST-0054,Elena Okafor,West,Online,Wireless Mouse,Electronics,5,  24.99 ,5%,completed,
+ORD-10172,04/18/2024,CUST-0010,N/A,North,online,   Two-Drawer Filing Cabinet  ,furniture,8,USD 165.00,5,refunded,
+ORD-10173,02-May-2024,CUST-0034,Petra Bell,WEST,partner,Sit-Stand Desk 140cm,Furniture,8,549.00,5,cancelled,priority
+ORD-10174,"April 01, 2024",CUST-0046,Farid Takeda,East,retail,Branded Polo Shirt,Apparel,7,$27.50,-5,completed,
+ORD-10175,2024/05/01,CUST-0022,Rosa Rossi,South,online,Two-Drawer Filing Cabinet,furniture,4,  165.00 ,10,Completed,
+ORD-10176,2024-04-13,CUST-0034,Petra Bell,north,in-store,Desk Organiser Tray,Office Supplies,3,USD 22.00,5%,completed,check PO
+ORD-10177,05/13/2024,CUST-0007, Kiara Sandoval,WEST,retail,Two-Drawer Filing Cabinet,Furniture,6,165.00,5,completed,
+ORD-10178,31/02/2024,CUST-0030,Sami Farrow,West,online,Ergonomic Task Chair,furniture,4,$289.00,10,completed,
+ORD-10179,"May 15, 2024",CUST-0049,Rosa Takeda,South,partner,LED Desk Lamp,Home & Kitchen,7,  42.30 ,5,completed,
+ORD-10180,2024/05/25,CUST-0006,Greta Takeda,West,online,Softshell Fleece Jacket,Apparel,8,USD 64.00,0,completed,call back
+  ORD-10181 ,2024-04-25,CUST-0025,Petra Hollis,SOUTH,Online,   Filter Coffee Machine,home & kitchen,4,74.99,15%,Completed,
+ORD-10182,06/22/2024,CUST-0013,Hana Alvarez,South,retail,A4 Paper Ream,Office Supplies,8,$6.75,0,pending,
+ORD-10183,13-Jun-2024,CUST-0026,Elena Gupta,east,retail,LED Desk Lamp,Home & Kitchen,6,  42.30 ,0,COMPLETED,call back
+ORD-10184,"February 24, 2024",CUST-0048,Quinn Hollis,North,retail,Filter Coffee Machine,home & kitchen,2,USD 74.99,10,completed,resend invoice
+ORD-10185,2024/04/02,CUST-0010,   Ivo Alvarez ,EAST,partner,Softshell Fleece Jacket,Apparel,1,64.00,20,completed,
+ORD-10186,2024-05-21,CUST-0035,Hana Hollis,East,in-store,Softshell Fleece Jacket,Apparel,4,$64.00,0%,completed,check PO
+ORD-10187,01/14/2024,CUST-0030,Sami Farrow,North,online,Insulated Water Bottle,home & kitchen,4,  19.95 ,20,Completed,resend invoice
+ORD-10188,14-Jun-2024,CUST-0040,Hana Lindqvist,West,partner,Sit-Stand Desk 140cm,Furniture,8,USD 549.00,10,completed,
+ORD-10189,"May 01, 2024",CUST-0056,Kiara Alvarez,EAST,partner,Softshell Fleece Jacket,Apparel,4,64.00,0,null,check PO
+ORD-10190,2024/04/02,CUST-0056,Kiara Alvarez,west,online,  Branded Polo Shirt  ,apparel,3,$27.50,0,completed,
+ ORD-10191 ,2024-04-14,CUST-0028,Omar Lindqvist,North,in-store,A4 Paper Ream,Office Supplies,0,  6.75 ,5%,cancelled,
+ORD-10192,05/31/2024,CUST-0019,Hana Farrow,East,online,Two-Drawer Filing Cabinet,Furniture,6,USD 165.00,5,completed,
+ORD-10193,09-May-2024,CUST-0032, Rosa Cortez ,WEST,retail,Wireless Mouse,electronics,8,24.99,0,Refunded,priority
+ORD-10194,"March 12, 2024",CUST-0043,Quinn Okafor,North,online,Sit-Stand Desk 140cm,Furniture,7,$549.00,5,refunded,
+ORD-10195,2024/04/26,CUST-0016,Bea Gupta,East,online,Whiteboard Marker Pack,Office Supplies,4,  11.40 ,20,completed,
+ORD-10196,2024-05-30,CUST-0060,Sami Moreau,East,in-store,Noise Cancelling Headset,electronics,4,USD 199.00,5%,COMPLETED,check PO
+ORD-10197,06/11/2024,CUST-0020,Omar Vance,SOUTH,retail,Ergonomic Task Chair,Furniture,6,289.00,0,pending,resend invoice
+ORD-10198,26-Mar-2024,CUST-0033,Tomas Rossi,West,online,Sit-Stand Desk 140cm,Furniture,4,$549.00,5,completed,
+ORD-10199,"June 02, 2024",CUST-0030,Sami Farrow,West,partner,  Wireless Mouse ,electronics,6,price on request,0,Completed,
+ORD-10200,2024/03/20,CUST-0047,Ivo Iversen,East,retail,Whiteboard Marker Pack,Office Supplies,4,USD 11.40,0,completed,
+  ORD-10201,2024-03-28,CUST-0038, Farid Alvarez  ,SOUTH,Online,USB-C Docking Hub,Electronics,7,89.50,0%,completed,
+ORD-10202,04/15/2024,CUST-0016,Bea Gupta,West,online,Filter Coffee Machine,home & kitchen,5,$74.99,15,completed,
+ORD-10203,06-May-2024,CUST-0056,Kiara Alvarez,South,partner,Wireless Mouse,Electronics,2,  24.99 ,10,completed,priority
+ORD-10204,"June 08, 2024",CUST-0053,Jonas Gupta,east,online,Two-Drawer Filing Cabinet,Furniture,6,USD 165.00,-,completed,resend invoice
+ORD-10205,2024/05/04,CUST-0058,Farid Vance,WEST,retail,Desk Organiser Tray,office supplies,3,22.00,5,Pending,
+ORD-10206,2024-06-19,CUST-0012,Rosa Bell,South,Online,Softshell Fleece Jacket,Apparel,3,$64.00,0%,pending,check PO
+ORD-10207,02/26/2024,CUST-0019,Hana Farrow,North,retail,Filter Coffee Machine,Home & Kitchen,1,  74.99 ,0,completed,resend invoice
+ORD-10208,08-Feb-2024,-,Bea Hollis,West,online,  USB-C Docking Hub,electronics,4,USD 89.50,0,refunded,
+ORD-10209,"February 13, 2024",CUST-0029, Liam Gupta  ,EAST,partner,Insulated Water Bottle,Home & Kitchen,6,19.95,0,COMPLETED,
+ORD-10210,2024/04/29,CUST-0006,Greta Takeda,East,online,Branded Polo Shirt,Apparel,8,$27.50,0,pending,
+ ORD-10211 ,2024-02-26,CUST-0030,Sami Farrow,north,Partner,Branded Polo Shirt,apparel,1,  27.50 ,0%,Completed,
+ORD-10212,02/08/2024,CUST-0005,Sami Rossi,West,partner,Heavy Duty Stapler,Office Supplies,2,USD 18.20,5,pending,
+ORD-10213,20-Jun-2024,CUST-0051,Farid Bell,SOUTH,retail,Insulated Water Bottle,Home & Kitchen,6,19.95,5,completed,priority
+ORD-10214,"May 06, 2024",CUST-0009,Hana Lindqvist,North,partner,USB-C Docking Hub,electronics,6,$89.50,5,completed,resend invoice
+ORD-10215,2024/04/27,CUST-0033,Tomas Rossi,North,retail,Softshell Fleece Jacket,Apparel,3,  64.00 ,5,completed,
+ORD-10216,2024-05-19,CUST-0026,Elena Gupta,North,in-store,Sit-Stand Desk 140cm,Misc,2,USD 549.00,10%,completed,priority
+ORD-10217,05/15/2024,CUST-0009, Hana Lindqvist  ,WEST,retail, Two-Drawer Filing Cabinet,furniture,7,165.00,0,Completed,resend invoice
+ORD-10218,17-Feb-2024,CUST-0020,Omar Vance,east,retail,Softshell Fleece Jacket,Apparel,8,$64.00,20,completed,
+ORD-10219,"May 01, 2024",CUST-0022,Rosa Rossi,North,online,Desk Organiser Tray,Office Supplies,8,  22.00 ,0,cancelled,
+ORD-10220,2024/03/16,CUST-0003,Quinn Duarte,East,retail,Branded Polo Shirt,NULL,4,USD 27.50,20,completed,call back
+  ORD-10221  ,2024-04-27,CUST-0038,Farid Alvarez,WEST,in-store,Whiteboard Marker Pack,Office-Supplies,7,11.40,20%,completed,
+ORD-10222,03/04/2024,CUST-0038,Farid Alvarez,West,partner,Softshell Fleece Jacket,Apparel,1,$64.00,0,COMPLETED,
+ORD-10223,09-May-2024,CUST-0041,Petra Farrow,East,online,Open Bookshelf,furniture,2,  132.50 ,10,Completed,call back
+ORD-10224,"February 01, 2024",CUST-0029,Liam Gupta,East,retail,A4 Paper Ream,Office Supplies,1,USD 6.75,20,pending,resend invoice
+ORD-10225,2024/04/23,CUST-0004,   Nadia Vance  ,SOUTH,partner,Softshell Fleece Jacket,Apparel,7,64.00,0,completed,
+ORD-10226,2024-03-24,CUST-0055,Farid Lindqvist,East,Online,  LED Desk Lamp  ,home & kitchen,2,$42.30,0%,completed,check PO
+ORD-10227,03/10/2024,CUST-0015,Ivo Kowal,South,retail,Whiteboard Marker Pack,Office Supplies,5,  11.40 ,0,pending,
+ORD-10228,11-Apr-2024,CUST-0042,Kiara Farrow,South,partner,Noise Cancelling Headset,Electronics,4,USD 199.00,0,completed,
+ORD-10229,"May 17, 2024",CUST-0021,Greta Cortez,WEST,online,Mechanical Keyboard,electronics,8,119.95,0,Completed,check PO
+ORD-10230,2024/05/20,CUST-0037,Bea Okafor,North,retail,27in 4K Monitor,Electronics,7,$379.00,5,completed,call back
+ ORD-10231,2024-03-17,CUST-0054,Elena Okafor,North,Online,Insulated Water Bottle,Home & Kitchen,7,  19.95 ,15%,completed,
+ORD-10232,03/24/2024,CUST-0015,Ivo Kowal,north,retail,Softshell Fleece Jacket,apparel,-2,USD 64.00,0,completed,
+ORD-10233,20-Jan-2024,CUST-0026, Elena Gupta  ,EAST,partner,Filter Coffee Machine,Home & Kitchen,1,74.99,15,completed,call back
+ORD-10234,"April 22, 2024",CUST-0050,Quinn Jansen,East,online,A4 Paper Ream,Office Supplies,2,$6.75,0,refunded,
+ORD-10235,2024/05/17,CUST-0047,Ivo Iversen,North,partner, Open Bookshelf  ,furniture,8,  132.50 ,0,Completed,
+ORD-10236,2024-06-03,CUST-0013,Hana Alvarez,West,in-store,USB-C Docking Hub,Electronics,7,USD 89.50,5%,refunded,check PO
+ORD-10237,06/06/2024,CUST-0048,Quinn Hollis,WEST,online,Ergonomic Task Chair,Furniture,3,289.00,20,completed,resend invoice
+ORD-10238,26-Mar-2024,CUST-0002,Mira Lindqvist,East,online,Desk Organiser Tray,office supplies,6,$22.00,10,cancelled,
+ORD-10239,"April 11, 2024",CUST-0001,Mira Jansen,east,partner,Softshell Fleece Jacket,Apparel,4,  64.00 ,0,cancelled,check PO
+ORD-10240,2024/05/03,CUST-0010,Ivo Alvarez,West,partner,Insulated Water Bottle,Home & Kitchen,3,USD 19.95,15,completed,call back
+  ORD-10241 ,2024-03-10,CUST-0050,   Quinn Jansen ,SOUTH,Partner,Softshell Fleece Jacket,apparel,5,64.00,10%,Completed,
+ORD-10242,05/05/2024,CUST-0038,Farid Alvarez,East,retail,Two-Drawer Filing Cabinet,Furniture,2,$165.00,ten percent,cancelled,
+ORD-10243,29-Mar-2024,CUST-0010,Ivo Alvarez,East,online,Open Bookshelf,Furniture,2,  132.50 ,10,completed,call back
+ORD-10244,"June 13, 2024",CUST-0029,Liam Gupta,East,retail,   Heavy Duty Stapler ,office supplies,1,USD 18.20,5,completed,resend invoice
+ORD-10245,2024/02/07,CUST-0050,Quinn Jansen,NORTH,partner,A4 Paper Ream,Office Supplies,6,-49.99,0,completed,
+ORD-10246,2024-04-25,CUST-0046,Farid Takeda,east,Partner,A4 Paper Ream,Office Supplies,4,$6.75,5%,completed,priority
+ORD-10247,04/17/2024,CUST-0031,Liam Kowal,West,partner,Branded Polo Shirt,apparel,4,  27.50 ,5,Cancelled,resend invoice
+ORD-10248,24-Apr-2024,CUST-0007,Kiara Sandoval,North,retail,USB-C Docking Hub,Electronics,7,USD 89.50,15,canceled,
+ORD-10249,"April 23, 2024",CUST-0009,   Hana Lindqvist  ,WEST,retail,Ergonomic Task Chair,Furniture,8,289.00,0,completed,check PO
+ORD-10250,2024/02/17,CUST-0048,Quinn Hollis,West,telesales,27in 4K Monitor,electronics,4,$379.00,10,completed,call back
+   ORD-10251  ,2024-03-29,CUST-0006,Greta Takeda,West,Partner,Branded Polo Shirt,Apparel,4,  27.50 ,10%,completed,
+ORD-10252,03/31/2024,CUST-0060,Sami Moreau,South,retail,27in 4K Monitor,Electronics,3,USD 379.00,20,cancelled,
+ORD-10253,20-Mar-2024,CUST-0030,Sami Farrow,NORTH,retail, Two-Drawer Filing Cabinet,furniture,6,165.00,0,Completed,call back
+ORD-10254,"May 02, 2024",CUST-0045,Mira Iversen,North,partner,Two-Drawer Filing Cabinet,Furniture,8,$165.00,15,completed,resend invoice
+ORD-10255,2024/04/21,CUST-0008,Hana Pereira,South,online,Branded Polo Shirt,Apparel,3,  27.50 ,0,completed,
+ORD-10256,2024-04-07,CUST-0055,Farid Lindqvist,North,Online,Sit-Stand Desk 140cm,furniture,8,USD 549.00,0%,completed,priority
+ORD-10257,06/01/2024,CUST-0033, Tomas Rossi  ,EAST,online,Two-Drawer Filing Cabinet,Furniture,8,"$189,999.99",20,cancelled,
+ORD-10258,08-Apr-2024,CUST-0044,Farid Okafor,East,retail,Branded Polo Shirt,Apparel,5,$27.50,0,pending,
+ORD-10259,"April 16, 2024",CUST-0060,Sami Moreau,North,retail,Mechanical Keyboard,electronics,1,  119.95 ,0,Completed,check PO
+ORD-10260,2024/04/02,CUST-0057,Amara Bell,west,partner,Wireless Mouse,Electronics,6,USD 24.99,0,pending,
+ ORD-10261  ,2024-03-27,CUST-0043,Quinn Okafor,WEST,in-store,Whiteboard Marker Pack,Office Supplies,8,11.40,0%,canceled,
+ORD-10262,04/12/2024,CUST-0040,Hana Lindqvist,North,retail,  Softshell Fleece Jacket,apparel,2,$64.00,0,completed,
+ORD-10263,02-Apr-2024,CUST-0007,Kiara Sandoval,East,partner,27in 4K Monitor,Electronics,4,  379.00 ,15,completed,call back
+ORD-10264,NULL,CUST-0017,Greta Moreau,East,partner,USB-C Docking Hub,Electronics,8,USD 89.50,5,completed,resend invoice
+ORD-10265,2024/02/06,CUST-0032, Rosa Cortez  ,WEST,online,Insulated Water Bottle,home & kitchen,1,19.95,10,Pending,
+ORD-10266,2024-04-12,CUST-0038,Farid Alvarez,East,Partner,Whiteboard Marker Pack,Office Supplies,7,$11.40,20%,pending,priority
+ORD-10267,02/13/2024,CUST-0032,Rosa Cortez,west,online,Wireless Mouse,Electronics,4,  24.99 ,20,completed,
+ORD-10268,26-Mar-2024,CUST-0028,Omar Lindqvist,North,partner,Desk Organiser Tray,office supplies,2,USD 22.00,0,completed,
+ORD-10269,"April 30, 2024",CUST-0047,Ivo Iversen,NORTH,partner,Ergonomic Task Chair,Furniture,6,289.00,5,completed,
+ORD-10270,2024/04/19,CUST-0049,Rosa Takeda,North,retail,Branded Polo Shirt,Apparel,6,$27.50,5,completed,
+ ORD-10271 ,2024-03-08,CUST-0044,Farid Okafor,South,Online,  Softshell Fleece Jacket  ,apparel,4,  64.00 ,0%,Completed,
+ORD-10272,04/19/2024,CUST-0014,Mira Kowal,West,retail,Noise Cancelling Headset,Electronics,6,USD 199.00,10,completed,
+ORD-10273,09-Jun-2024,CUST-0040,   Hana Lindqvist  ,SOUTH,online,Wireless Mouse,Electronics,2,24.99,0,completed,call back
+ORD-10274,"April 14, 2024",CUST-0045,Mira Iversen,south,retail,Heavy Duty Stapler,office supplies,6,$18.20,10,PENDING,
+ORD-10275,2024/04/27,CUST-0032,Rosa Cortez,South,partner,Softshell Fleece Jacket,Apparel,2,  64.00 ,5,completed,
+ORD-10276,2024-02-08,CUST-0014,Mira Kowal,South,Partner,Filter Coffee Machine,Home-&-Kitchen,6,USD 74.99,20%,completed,check PO
+ORD-10277,05/11/2024,CUST-0060,Sami Moreau,SOUTH,online,Mechanical Keyboard,electronics,7,119.95,20,Completed,
+ORD-10278,12-Apr-2024,CUST-0038,Farid Alvarez,East,online,Softshell Fleece Jacket,Apparel,3,$64.00,0,completed,
+ORD-10279,"May 02, 2024",CUST-0005,Sami Rossi,West,online,Heavy Duty Stapler,Office Supplies,1,  18.20 ,5,completed,
+ORD-10280,2024/01/16,CUST-0021,Greta Cortez,North,retail,  Noise Cancelling Headset,electronics,6,USD 199.00,0,completed,call back
+   ORD-10281 ,2024-05-14,CUST-0010, Ivo Alvarez ,WEST,Online,27in 4K Monitor,Electronics,3,379.00,0%,cancelled,
+ORD-10282,03/23/2024,CUST-0021,Greta Cortez,North,partner,Sit-Stand Desk 140cm,Furniture,1,$549.00,0,completed,
+ORD-10283,08-Jun-2024,CUST-0057,Amara Bell,West,retail,Branded Polo Shirt,apparel,8,  27.50 ,0,Completed,call back
+ORD-10284,"February 22, 2024",CUST-0009,Hana Lindqvist,North,retail,Softshell Fleece Jacket,Apparel,4,USD 64.00,5,cancelled,resend invoice
+ORD-10285,2024/03/25,CUST-0027,Mira Okafor,WEST,online,Heavy Duty Stapler,Office Supplies,1,18.20,5,completed,
+ORD-10286,2024-05-15,CUST-0059,Kiara Iversen,East,in-store,Filter Coffee Machine,home & kitchen,2,$74.99,10%,pending,check PO
+ORD-10287,05/04/2024,CUST-0043,Quinn Okafor,North,partner,Branded Polo Shirt,Apparel,4,  27.50 ,5,canceled,resend invoice
+ORD-10288,09-Feb-2024,CUST-0030,Sami Farrow,west,retail,Branded Polo Shirt,Apparel,2,USD 27.50,20,refunded,
+ORD-10289,"February 02, 2024",CUST-0049,  Rosa Takeda  ,EAST,retail,  Sit-Stand Desk 140cm,furniture,3,549.00,0,Pending,
+ORD-10290,2024/04/30,CUST-0010,Ivo Alvarez,South,online,Branded Polo Shirt,Apparel,1,$27.50,0,completed,
+ ORD-10291,2024-01-31,CUST-0046,Farid Takeda,West,in-store,Branded Polo Shirt,Apparel,1,  27.50 ,5%,completed,
+ORD-10292,03/02/2024,CUST-0031,Liam Kowal,North,partner,Branded Polo Shirt,apparel,2,USD 27.50,5,completed,
+ORD-10293,05-May-2024,CUST-0020,Omar Vance,EAST,retail,USB-C Docking Hub,Electronics,8,89.50,0,cancelled,priority
+ORD-10294,"April 26, 2024",CUST-0057,Amara Bell,South,retail,Two-Drawer Filing Cabinet,Furniture,8,$165.00,5,completed,
+ORD-10295,2024/06/11,CUST-0033,Tomas Rossi,north,online,Heavy Duty Stapler,office supplies,3,  18.20 ,0,Cancelled,
+ORD-10296,2024-05-23,CUST-0049,Rosa Takeda,West,in-store,Insulated Water Bottle,Home & Kitchen,5,USD 19.95,5%,completed,priority
+ORD-10297,04/21/2024,CUST-0054, Elena Okafor ,NORTH,online,Branded Polo Shirt,Apparel,7,27.50,0,completed,resend invoice
+ORD-10298,30-Mar-2024,CUST-0013,Hana Alvarez,South,online, Ergonomic Task Chair ,furniture,1,$289.00,0,completed,
+ORD-10299,"April 03, 2024",CUST-0023,Sami Cortez,West,online,Softshell Fleece Jacket,Apparel,2,  64.00 ,15,completed,check PO
+ORD-10300,2024/04/08,CUST-0043,Quinn Okafor,North,online,Heavy Duty Stapler,Office Supplies,3,USD 18.20,5,REFUNDED,
+ORD-10004,"April 05, 2024",CUST-0045,Mira Iversen,South,partner,Mechanical Keyboard,electronics,8,USD 119.95,0,cancelled,resend invoice
+ORD-10046,2024-05-17,CUST-0022,Rosa Rossi,North,Online,  Noise Cancelling Headset  ,electronics,2,$199.00,0%,completed,check PO
+ORD-10092,05/12/2024,CUST-0027,Mira Okafor,north,retail,Noise Cancelling Headset,Electronics,3,USD 199.00,15,COMPLETED,
+ORD-10138,02-Feb-2024,CUST-0046,Farid Takeda,West,online,Ergonomic Task Chair,Furniture,5,$289.00,0,completed,
+ORD-10169,"February 24, 2024",CUST-0011, Caleb Pereira ,SOUTH,online,Branded Polo Shirt,apparel,1,27.50,5,Refunded,
+ORD-10203,06-May-2024,CUST-0056,Kiara Alvarez,South,partner,Wireless Mouse,Electronics,2,  24.99 ,10,completed,priority
+ORD-10236,2024-06-03,CUST-0013,Hana Alvarez,West,in-store,USB-C Docking Hub,Electronics,7,USD 89.50,5%,refunded,check PO
+ORD-10272,04/19/2024,CUST-0014,Mira Kowal,West,retail,Noise Cancelling Headset,Electronics,6,USD 199.00,10,completed,
+ORD-10009,"April 24, 2024",CUST-0011,   Caleb Pereira  ,NORTH,retail,Whiteboard Marker Pack,Office Supplies,3,11.40,10,pending,amended
+ ORD-10061,2024-04-10,CUST-0005,Sami Rossi,EAST,Online,Filter Coffee Machine,home & kitchen,7,74.99,5%,pending,amended
+ORD-10116,2024-03-25,CUST-0045,Mira Iversen,East,Partner,Softshell Fleece Jacket,Apparel,5,USD 64.00,0%,pending,amended
+ORD-10160,2024/03/21,CUST-0009,Hana Lindqvist,West,partner,USB-C Docking Hub,electronics,7,USD 89.50,20,pending,amended
+ ORD-10211 ,2024-02-26,CUST-0030,Sami Farrow,north,Partner,Branded Polo Shirt,apparel,3,  27.50 ,0%,pending,amended
+ORD-10259,"April 16, 2024",CUST-0060,Sami Moreau,North,retail,Mechanical Keyboard,electronics,8,  119.95 ,0,pending,amended
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
